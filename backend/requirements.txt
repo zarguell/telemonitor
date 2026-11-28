@@ -1,5 +1,5 @@
 fastapi>=0.165,<0.166
-uvicorn[standard]>=0.54,<0.55
+uvicorn[standard]>=0.55,<0.56
 SQLAlchemy>=2.1,<2.2
 psycopg[binary]>=3.3,<3.4
 alembic>=1.20,<1.21
