@@ -7,7 +7,7 @@ services:
     # NOT upgraded by changing the tag: PG19 refuses to start on 18/docker. See
     # "Upgrading PostgreSQL" in website/src/content/docs/docs/installation.md before
     # bumping an existing stack.
-    image: postgres:19-alpine@sha256:5486f5ec5895b1865a92723024e364ed90d09f3def5380251a0523df50608baa
+    image: postgres:19-alpine@sha256:5ff02674c0b20dbb699e58729e56619dec69c9f3f691f303b629c0326f552c89
     environment:
       POSTGRES_USER: telemonitor
       POSTGRES_PASSWORD: telemonitor
