@@ -11,6 +11,6 @@ PyJWT>=2.15,<2.16
 pydantic>=2.14,<2.15
 pydantic-settings>=2.16,<2.17
 httpx>=0.29,<0.30
-regex>=2026.7,<2027
+regex>=2027.1,<2028
 base58check>=1.0,<1.1
 pytest>=9.2,<9.3
